@@ -1,4 +1,4 @@
-:HL["/shelter-jewelry-preview/_next/static/chunks/2wkeo689h9obg.css","style"]
+:HL["/shelter-jewelry-preview/_next/static/chunks/42eckrs2frq92.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"wtNckX92ygagA6MiFmOZx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"2LHbdap1AoH-tl0iEWt4u","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
