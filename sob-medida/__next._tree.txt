@@ -4,4 +4,4 @@
 :HL["/shelter-jewelry-preview/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"sob-medida","h":64,"c":"$Q2"}]]
-0:{"b":"2LHbdap1AoH-tl0iEWt4u","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"CyIbXFEEtVsDkU1qDn5BA","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
